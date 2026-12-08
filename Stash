@@ -1,0 +1,19 @@
+git stash push -u -m "UI work in progress"
+
+git switch main
+git pull origin main
+
+git switch -c fix/login-backend
+
+# Fix backend bug
+
+git add .
+git commit -m "fix: resolve backend login issue"
+
+git push -u origin fix/login-backend
+
+# Create PR on GitHub
+
+git switch ui
+git stash list
+git stash pop

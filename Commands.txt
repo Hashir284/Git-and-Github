@@ -10,23 +10,58 @@ git log --oneline
 git restore --staged index.css
 
 git branch ui
-git branch 
-git branch -a
+git branch
+git branch -a -> local + remote
+//remotes/origin/main
+//- Ye GitHub ki Remote Tracking Branch hai.
+//- Ye remote main branch ki locally stored information rakhti hai.
+git branch -r -> remote
+git branch -l -> local
 git switch ui
 git switch 
+git switch -f master OR git switch --discard-changes master 
 git branch -d ui
 git switch -c ui
 git merge feature-branch
 
-git stash OR git stash -u
+git stash(only for staged) OR git stash -u(for both unstaged and unstaged)
 git stash list
 git stash pop
 git stash apply
-git stash show -p
-git stash drop stash@{0}
+git stash show -p ---> saved changes ka complete code difference (diff) dikhana
+git stash drop "stash@{0}"
+git stash pop "stash@{0}"
+git stash apply "stash@{0}"
 git stash clear ---=>>>>>>>> all delete
 git stash push -m "login work" -u
 
 git tag
-ANNOVATED TAGS: git tag -a v1.0 -m "My release 1"
-lIGHT WEIGHT TAGS: git tag V1.1
+ANNOTED TAGS: 
+git tag -a v1.0 -m "My release 1" -->Ismein tag ke saath 
+message, author aur date bhi save hoti hai.
+lIGHT WEIGHT TAGS: 
+git tag V1.1
+git show v1.0.0
+git push origin v1.0.0 --> GitHub par tag push karna
+git push origin --tags --> GitHub par saare tag push karna
+git tag -d v1.0.0
+git push origin --delete v1.0.0
+Tag on Specific Commit:
+git tag -a v1.2 -m "My release 2" 76b4b9c
+git tag v1.0.0 <commit-hash>
+
+git fetch origin
+git pull --> ka matlab hai GitHub/remote repository se latest changes apne local computer mein lana.
+git diff --> ka matlab hai apne code mein jo changes kiye hain, unko compare karke dekhna aur Ye tumhare unstaged changes show karta hai.
+
+git push -u origin feature/12-login-page --> git push -u origin feature/12-login-page ka matlab hai apni local branch ko GitHub par upload karna aur uske saath upstream tracking set karna.
+1. -u (Upstream)
+Yeh Git ko batata hai ke aapki local branch (feature/12-login-page) ko GitHub (remote origin) ki isi naam wali branch ke sath permanently link (track) kar de.
+Faida: Agli baar sirf git push ya git pull likh sakte ho.
+
+2. origin
+Ye tumhari remote repository ka default naam hai.
+Example:
+git remote -v
+Output:
+origin  https://github.com/Hashir284/Git-and-Github.git
