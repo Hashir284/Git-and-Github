@@ -53,7 +53,7 @@ git tag v1.0.0 <commit-hash>
 git switch feature/login
 git rebase main
 git rebase --continue
-git rebase --abort
+git rebase --abortt
 
 git fetch origin
 git pull --> ka matlab hai GitHub/remote repository se latest changes apne local computer mein lana.
