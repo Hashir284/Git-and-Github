@@ -50,6 +50,11 @@ Tag on Specific Commit:
 git tag -a v1.2 -m "My release 2" 76b4b9c
 git tag v1.0.0 <commit-hash>
 
+git switch feature/login
+git rebase main
+git rebase --continue
+git rebase --abort
+
 git fetch origin
 git pull --> ka matlab hai GitHub/remote repository se latest changes apne local computer mein lana.
 git diff --> ka matlab hai apne code mein jo changes kiye hain, unko compare karke dekhna aur Ye tumhare unstaged changes show karta hai.
