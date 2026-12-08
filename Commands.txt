@@ -1,3 +1,10 @@
+winget install --id GitHub.cli
+gh --version
+git config --global user.name "Muhammad Hashir"
+git config --global user.email "onlyforprofile1@gmail.com"
+gh auth login
+gh auth status
+
 git status
 git init
 git clone <url>
