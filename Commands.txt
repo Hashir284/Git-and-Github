@@ -1,9 +1,19 @@
-winget install --id GitHub.cli
-gh --version
 git config --global user.name "Muhammad Hashir"
 git config --global user.email "onlyforprofile1@gmail.com"
+git config --global --list
+winget install --id GitHub.cli
+gh --version
 gh auth login
-gh auth status
+gh auth status 
+OR
+git config --global user.name "Muhammad Hashir"
+git config --global user.email "onlyforprofile1@gmail.com"
+git config --global --list
+git credential-manager --version
+git credential-manager github login
+git credential-manager github list
+git credential-manager github logout
+git credential-manager erase --> Agar command supported nahi hai, toh saved credentials remove karne ke liye
 
 git status
 git init
