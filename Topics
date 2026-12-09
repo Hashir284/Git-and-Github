@@ -1,0 +1,28 @@
+Introduction to Course
+00:22 What is VCS?
+03:09 What is Git?
+04:17 Features of Git
+05:06 Git Installation on Windows
+07:10 Git Installation on Linux
+08:53 Git Configuration
+12:13Create Local Git Repo
+14:51 Staging Area vs Commit
+19:14 Git Commit
+25:29 Git Diff (Command).
+28:36 Logging in Git
+29:48 Git Show
+33:01 Git Checkout
+38:02 Git Restore
+43:33 Git Reset
+46:40 Remote Repo
+54:25 Git Clone
+59:03 Github Setup (Personal Access Token / SSH)
+1:09:33 Git Pull
+1:13:28 Git Branching and Merging
+1:25:45 Git Merge Conflicts
+1:32:52 Git Forking and Pull Request
+1:41:53 Issue in Github
+1:44:10 GitIgnore
+1:46:26 What are Git Tags?
+1:56:33 GitHub Container Registry
+1:58:00 Host Website on GitHub
